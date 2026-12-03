@@ -1,4 +1,3 @@
-# bayview-ai-voice-service-desk
 # Voice AI Service Desk Agent for a Community College (ElevenAgents demo)
 
 2-minute demo: <link>
